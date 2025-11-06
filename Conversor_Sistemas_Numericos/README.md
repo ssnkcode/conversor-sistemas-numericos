@@ -1,24 +1,21 @@
-# Conversor de Sistemas Numéricos
-Este proyecto es una aplicación web que permite convertir números entre distintos sistemas numéricos: decimal, binario, octal y hexadecimal. La idea es que cualquier persona, sin conocimientos técnicos, pueda ingresar un número en uno de estos formatos y obtener su equivalente en los demás.
+# Conversor entre Sistemas Numéricos
 
-## Cómo funciona
-Ingresás el número que querés convertir.
+Una herramienta web intuitiva diseñada para transformar números entre diferentes bases numéricas: decimal, binario, octal y hexadecimal. Desarrollada para que cualquier usuario, independientemente de su nivel técnico, pueda realizar conversiones numéricas de forma sencilla y rápida.
 
-Seleccionás el sistema numérico de origen (por ejemplo, decimal).
+## ¿Cómo utilizarlo?
 
-Elegís el sistema numérico al que querés convertir ese número (por ejemplo, binario).
+1. **Ingresá** el valor numérico que deseás convertir
+2. **Seleccioná** el sistema de origen (base del número ingresado)
+3. **Elegí** el sistema destino (base a la que querés convertir)
+4. **Obtené** instantáneamente el resultado equivalente en la base seleccionada
 
-Al hacer clic en convertir, la aplicación te muestra el número en el sistema elegido.
+Esta herramienta resulta especialmente valiosa para estudiantes, profesionales de informática, electrónica o cualquier persona interesada en comprender el funcionamiento de los diferentes sistemas de numeración.
 
-El objetivo es facilitar la comprensión y el trabajo con diferentes bases numéricas, algo muy útil en áreas como la informática, la electrónica o simplemente para aprender más sobre cómo funcionan los números.
+## Características Implementadas ✅
 
-## Mejoras planificadas ✅✅✅✅
-1. _Soporte para números con coma (decimales):_ incorporar la posibilidad de convertir números que tengan parte decimal. ✅
+- **Soporte para números decimales** - Conversión de valores con parte fraccionaria
+- **Diseño adaptable** - Interfaz optimizada para desktop, tablets y móviles
+- **Operaciones binarias** - Cálculos aritméticos directos entre números binarios
+- **Registro histórico** - Almacenamiento local de conversiones anteriores para consulta posterior
 
-2. _Diseño responsive:_ para que la aplicación se adapte y se vea bien en cualquier dispositivo, ya sea computadora, tablet o celular.✅
-
-3. _Operaciones con números binarios:_ sumar, restar, multiplicar y dividir directamente números en binario dentro de la aplicación.✅
-
-4. _Historial de conversiones:_ guardar las conversiones realizadas por el usuario usando localStorage, para que pueda consultarlas más tarde sin perder información. ✅
-
-*Además, seguiré agregando mejoras y refinamientos a medida que avance con el proyecto.*
+El proyecto continúa en evolución con nuevas funcionalidades y mejoras constantes en la experiencia de usuario.
